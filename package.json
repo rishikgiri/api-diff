@@ -1,0 +1,49 @@
+{
+  "name": "@rkgiri/api-diff",
+  "version": "0.1.0",
+  "description": "Compares two OpenAPI files and tells you what breaks for the people who use your API.",
+  "keywords": [
+    "openapi",
+    "swagger",
+    "breaking-changes",
+    "api",
+    "ci"
+  ],
+  "homepage": "https://rishikeshkumar.com/node-packages/api-diff/",
+  "license": "MIT",
+  "author": "Rishikesh Giri (https://rishikeshkumar.com)",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./types/index.d.ts",
+  "bin": {
+    "api-diff": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "types"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishikgiri/api-diff.git"
+  },
+  "bugs": "https://github.com/rishikgiri/api-diff/issues",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  }
+}
